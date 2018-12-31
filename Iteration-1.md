@@ -1,14 +1,13 @@
 Roles:
 
-Product Owner - Jody
+* Scrum Master - Jody
 
-Scrum Master - Zac
-
+* Product Owner - Zac
 
 
 
 Scrums:
 
-Time - 12:00-12:15pm
+* Time - 12:00-12:15pm
 
-Location - Think Tank 17
+* Location - Think Tank 17
