@@ -1,6 +1,6 @@
 Roles:
 
-* Scrum Master - Constantina Hug
+* Scrum Master - Jody Wu
 
 * Product Owner - Hirva Shah
 
