@@ -1,8 +1,8 @@
 Roles:
 
-* Scrum Master - Nat
+* Scrum Master - Hirva Shah
 
-* Product Owner - Con
+* Product Owner - Constantina Hug
 
 
 
