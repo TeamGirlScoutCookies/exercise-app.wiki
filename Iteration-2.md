@@ -1,8 +1,8 @@
 Roles:
 
-* Scrum Master - Con
+* Scrum Master - Constantina Hug
 
-* Product Owner - Hirva
+* Product Owner - Natalie Cluck
 
 
 
