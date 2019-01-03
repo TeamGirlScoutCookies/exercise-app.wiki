@@ -1,8 +1,8 @@
 Roles:
 
-* Scrum Master - Zac
+* Scrum Master - Natalie Cluck
 
-* Product Owner - Nat
+* Product Owner - Zac Steer
 
 
 
