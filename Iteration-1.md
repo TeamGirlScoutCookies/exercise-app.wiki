@@ -1,9 +1,8 @@
 Roles:
 
-* Scrum Master - Jody
+* Scrum Master - Zac Steer
 
-* Product Owner - Zac
-
+* Product Owner - Jody Wu
 
 
 Scrums:
